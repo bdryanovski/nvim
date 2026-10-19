@@ -5,7 +5,6 @@ vim.pack.add({
     'https://github.com/rebelot/kanagawa.nvim',
     'https://github.com/catppuccin/nvim',
     'https://github.com/vague-theme/vague.nvim',
-    'https://github.com/kyzabuilds/xeno.nvim',
 })
 
 require('rose-pine').setup({
