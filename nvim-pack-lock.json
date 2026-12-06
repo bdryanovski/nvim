@@ -69,10 +69,6 @@
       "rev": "f37326ce84a380018b9330f9ca599d6821698e0a",
       "src": "https://github.com/oskarnurm/koda.nvim"
     },
-    "lazydev.nvim": {
-      "rev": "ff2cbcba459b637ec3fd165a2be59b7bbaeedf0d",
-      "src": "https://github.com/folke/lazydev.nvim"
-    },
     "lspkind.nvim": {
       "rev": "c7274c48137396526b59d86232eabcdc7fed8a32",
       "src": "https://github.com/onsails/lspkind.nvim"
@@ -138,7 +134,7 @@
       "src": "https://github.com/catgoose/nvim-colorizer.lua"
     },
     "nvim-lsp-file-operations": {
-      "rev": "a7ac3f9c828c12ec022551a757217759c0d7f97c",
+      "rev": "ee6f40092c08d1e8234225a192938fb153818aa8",
       "src": "https://github.com/antosha417/nvim-lsp-file-operations"
     },
     "nvim-lspconfig": {
